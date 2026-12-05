@@ -38,7 +38,7 @@
 .ds4 .trigger {
     width: 99px;
     height: 100%;
-    background: url(Trigger_Pressed.png);
+    background: url(Trigger_Pressed.png) !important;
     opacity: 0;
 }
 
@@ -54,7 +54,7 @@
 .ds4 .bumper {
     width: 200px;
     height: 45px;
-    background: url(Bumper.png) no-repeat;
+    background: url(Bumper.png) no-repeat !important;
     opacity: 0;
 }
 
@@ -67,7 +67,7 @@
 }
 
 .ds4 .bumper.pressed {
-    opacity: 0.8;
+    opacity: 0.8 !important;
 }
 
 .ds4 .bumper.left {
@@ -87,12 +87,20 @@
     top: 74px;
 }
 
+.ds4 .touchpad.pressed {
+    opacity: 0 !important;
+}
+
 .ds4 .meta {
     width: 100px;
     height: 100px;
     position: absolute;
     left: 406px;
     bottom: 264px;
+}
+
+.ds4 .meta.pressed {
+    opacity: 0 !important;
 }
 
 .ds4 .arrows {
@@ -103,14 +111,22 @@
     left: 227px;
 }
 
-.ds4 .back, .ds4 .start {
-    background: url(Select.png);
+.ds4 .back {
+    background: url(Select.png) no-repeat !important;
     width: 26px;
     height: 43px;
     opacity: 0;
+    position: absolute;
+    left: 30px;
+    bottom: -30px;
+    float: left;
 }
 
 .ds4 .start {
+    background: url(Start.png) no-repeat !important;
+    width: 26px;
+    height: 43px;
+    opacity: 0;
     position: absolute;
     left: 406px;
     bottom: -30px;
@@ -118,15 +134,8 @@
     background-position: 0px 0;
 }
 
-.ds4 .back {
-    position: absolute;
-    left: 30px;
-    bottom: -30px;
-    float: left;
-}
-
 .ds4 .back.pressed, .ds4 .start.pressed {
-    opacity: 1;
+    opacity: 1 !important;
 }
 
 .ds4 .abxy {
@@ -184,7 +193,7 @@
 
 .ds4 .stick {
     position: absolute;
-    background: url(SticksRed.png);
+    background: url(SticksRed.png) !important;
     height: 94px;
     width: 94px;
 }
