@@ -6,7 +6,8 @@
     height: 700px !important;
     width: 912px !important;
     margin-top: 0px !important;
-    position: relative;
+    top: 280px !important;
+    position: relative !important;
 }
 
 .controller.ds4::before {
