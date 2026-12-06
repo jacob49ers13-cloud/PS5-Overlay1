@@ -1,14 +1,24 @@
 /*BEGIN PS5 Controller Styling*/
+body, .controller-container {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    min-height: 100vh !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
 .controller.ds4 {
     background-image: url(Shellnobuttons.png) !important;
     background-size: contain !important;
     background-repeat: no-repeat !important;
     height: 700px !important;
     width: 912px !important;
-    margin: 0px !important;
-    top: 40px !important;
-    left: 40px !important;
-    position: fixed !important;
+    margin: 0 auto !important;
+    top: 0px !important;
+    left: 0px !important;
+    transform: none !important;
+    position: relative !important;
 }
 
 .controller.ds4::before {
