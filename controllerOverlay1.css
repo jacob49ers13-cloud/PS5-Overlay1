@@ -5,11 +5,10 @@
     background-repeat: no-repeat !important;
     height: 700px !important;
     width: 912px !important;
-    margin-left: -456px !important;
-    margin-top: -350px !important;
-    top: 50% !important;
-    left: 50% !important;
-    position: absolute !important;
+    margin: 0px !important;
+    top: 40px !important;
+    left: 40px !important;
+    position: fixed !important;
 }
 
 .controller.ds4::before {
@@ -29,7 +28,7 @@
     display: none;
 }
 
-/* Triggers (L2 / R2) */
+/* Triggers (L2 / R2) - White PS5 Pressed */
 .ds4 .triggers {
     width: 598px;
     height: 90px;
@@ -54,7 +53,7 @@
     transform: rotateY(180deg) !important;
 }
 
-/* Bumpers (L1 / R1) */
+/* Bumpers (L1 / R1) - White PS5 Pressed */
 .ds4 .bumper {
     width: 200px;
     height: 45px;
@@ -71,7 +70,7 @@
 }
 
 .ds4 .bumper.pressed {
-    opacity: 0.9 !important;
+    opacity: 1 !important;
 }
 
 .ds4 .bumper.left {
@@ -83,7 +82,7 @@
     transform: rotateY(180deg) !important;
 }
 
-/* PS5 Touchpad */
+/* PS5 Touchpad - White PS5 Pressed */
 .ds4 .touchpad {
     width: 350px;
     height: 300px;
@@ -97,7 +96,7 @@
     opacity: 1 !important;
 }
 
-/* PS5 Home Button */
+/* PS5 Home Button - White PS5 Pressed */
 .ds4 .meta {
     width: 100px;
     height: 100px;
@@ -111,7 +110,7 @@
     opacity: 1 !important;
 }
 
-/* Share & Options */
+/* Share & Options - White PS5 Pressed */
 .ds4 .arrows {
     position: absolute;
     width: 352px;
@@ -146,7 +145,7 @@
     opacity: 1 !important;
 }
 
-/* Face Buttons (X, O, Square, Triangle) */
+/* Face Buttons (X, O, Square, Triangle) - Hidden normally, bright white when pressed */
 .ds4 .abxy {
     position: absolute;
     width: 170px;
@@ -156,13 +155,16 @@
 }
 
 .ds4 .abxy .button {
-    background-image: url(https://github.io) !important;
     opacity: 0 !important;
 }
 
 .ds4 .abxy .button.pressed {
-    background-position-y: 55px !important;
     opacity: 1 !important;
+    filter: brightness(4) grayscale(1) !important;
+}
+
+.ds4 .button.pressed {
+    background-position-y: 55px;
 }
 
 .ds4 .a {
@@ -188,7 +190,7 @@
     bottom: 119px;
 }
 
-/* Thumbsticks (Red normally, PS5 pressed sprite on L3/R3 click) */
+/* Thumbsticks (Red normally, bright white on L3/R3 click) */
 .ds4 .sticks {
     position: absolute;
     width: 364px;
@@ -204,14 +206,8 @@
     width: 94px;
 }
 
-.ds4 .stick.pressed.left {
-    background: url(https://github.io) no-repeat !important;
-    background-position-x: -96px !important;
-}
-
-.ds4 .stick.pressed.right {
-    background: url(https://github.io) no-repeat !important;
-    background-position-x: -192px !important;
+.ds4 .stick.pressed {
+    filter: brightness(4) grayscale(1) !important;
 }
 
 .ds4 .stick.left {
@@ -224,7 +220,7 @@
     left: calc(100% - 105px);
 }
 
-/* D-Pad */
+/* D-Pad - Hidden normally, bright white when pressed */
 .ds4 .dpad {
     position: absolute;
     width: 125px;
@@ -234,7 +230,6 @@
 }
 
 .ds4 .dpad .face {
-    background-image: url(https://github.io) !important;
     opacity: 0 !important;
 }
 
@@ -273,11 +268,8 @@
 }
 
 .ds4 .face.pressed {
-    background-position-y: 52px !important;
     opacity: 1 !important;
-}
-
-.ds4.half {
-    margin-top: -300px;
+    filter: brightness(4) grayscale(1) !important;
+    background-position-y: 52px;
 }
 /*END PS5 Controller Styling*/
