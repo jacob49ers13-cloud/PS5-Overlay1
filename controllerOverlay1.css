@@ -38,7 +38,7 @@ body, .controller-container {
     display: none;
 }
 
-/* Triggers (L2 / R2) - White PS5 Pressed */
+/* Triggers (L2 / R2) - Uses your Trigger_Pressed.png L2 + R2 halves */
 .ds4 .triggers {
     width: 598px;
     height: 90px;
@@ -50,24 +50,27 @@ body, .controller-container {
 .ds4 .trigger {
     width: 99px;
     height: 100%;
-    background: url(https://github.io) no-repeat !important;
+    background-image: url(Trigger_Pressed.png) !important;
+    background-repeat: no-repeat !important;
     opacity: 0;
 }
 
 .ds4 .trigger.left {
     float: left;
+    background-position-x: 0px !important;
 }
 
 .ds4 .trigger.right {
     float: right;
-    transform: rotateY(180deg) !important;
+    background-position-x: -99px !important;
 }
 
-/* Bumpers (L1 / R1) - White PS5 Pressed */
+/* Bumpers (L1 / R1) - Uses your BumperWhite.png */
 .ds4 .bumper {
     width: 200px;
     height: 45px;
-    background: url(https://github.io) no-repeat !important;
+    background-image: url(BumperWhite.png) !important;
+    background-repeat: no-repeat !important;
     opacity: 0;
 }
 
@@ -80,7 +83,7 @@ body, .controller-container {
 }
 
 .ds4 .bumper.pressed {
-    opacity: 1 !important;
+    opacity: 0.9 !important;
 }
 
 .ds4 .bumper.left {
@@ -92,7 +95,7 @@ body, .controller-container {
     transform: rotateY(180deg) !important;
 }
 
-/* PS5 Touchpad - White PS5 Pressed */
+/* Touchpad - Bright white highlight when pressed */
 .ds4 .touchpad {
     width: 350px;
     height: 300px;
@@ -102,11 +105,11 @@ body, .controller-container {
 }
 
 .ds4 .touchpad.pressed {
-    background: url(https://github.io) no-repeat center !important;
     opacity: 1 !important;
+    filter: brightness(5) grayscale(1) !important;
 }
 
-/* PS5 Home Button - White PS5 Pressed */
+/* PS Button - Bright white highlight when pressed */
 .ds4 .meta {
     width: 100px;
     height: 100px;
@@ -116,11 +119,11 @@ body, .controller-container {
 }
 
 .ds4 .meta.pressed {
-    background: url(https://github.io) no-repeat center !important;
     opacity: 1 !important;
+    filter: brightness(5) grayscale(1) !important;
 }
 
-/* Share & Options - White PS5 Pressed */
+/* Share & Options - Uses your Selectwhite.png & Startwhite.png */
 .ds4 .arrows {
     position: absolute;
     width: 352px;
@@ -130,7 +133,8 @@ body, .controller-container {
 }
 
 .ds4 .back {
-    background: url(https://github.io) no-repeat !important;
+    background-image: url(Selectwhite.png) !important;
+    background-repeat: no-repeat !important;
     width: 26px;
     height: 43px;
     opacity: 0;
@@ -141,7 +145,8 @@ body, .controller-container {
 }
 
 .ds4 .start {
-    background: url(https://github.io) no-repeat !important;
+    background-image: url(Startwhite.png) !important;
+    background-repeat: no-repeat !important;
     width: 26px;
     height: 43px;
     opacity: 0;
@@ -170,32 +175,24 @@ body, .controller-container {
 
 .ds4 .abxy .button.pressed {
     opacity: 1 !important;
-    filter: brightness(4) grayscale(1) !important;
-}
-
-.ds4 .button.pressed {
-    background-position-y: 55px;
+    filter: brightness(5) grayscale(1) !important;
 }
 
 .ds4 .a {
-    background-position: 0 0;
     bottom: 0px;
     left: 58px;
 }
 
 .ds4 .b {
-    background-position: -57px 0;
     top: 57px;
     right: -3px;
 }
 
 .ds4 .x {
-    background-position: -113px 0;
     top: 57px;
 }
 
 .ds4 .y {
-    background-position: 55px 0;
     left: 58px;
     bottom: 119px;
 }
@@ -211,13 +208,14 @@ body, .controller-container {
 
 .ds4 .stick {
     position: absolute;
-    background: url(SticksRed.png) no-repeat !important;
+    background-image: url(SticksRed.png) !important;
+    background-repeat: no-repeat !important;
     height: 94px;
     width: 94px;
 }
 
 .ds4 .stick.pressed {
-    filter: brightness(4) grayscale(1) !important;
+    filter: brightness(5) grayscale(1) !important;
 }
 
 .ds4 .stick.left {
@@ -256,30 +254,25 @@ body, .controller-container {
 .ds4 .face.up {
     left: 44px;
     top: 0;
-    background-position: -37px 0px;
 }
 
 .ds4 .face.down {
     left: 44px;
     bottom: 0;
-    background-position: 0px 0;
 }
 
 .ds4 .face.left {
     top: 45px;
     left: 0;
-    background-position: 104px 0;
 }
 
 .ds4 .face.right {
     top: 45px;
     right: 0px;
-    background-position: 52px 0;
 }
 
 .ds4 .face.pressed {
     opacity: 1 !important;
-    filter: brightness(4) grayscale(1) !important;
-    background-position-y: 52px;
+    filter: brightness(5) grayscale(1) !important;
 }
 /*END PS5 Controller Styling*/
